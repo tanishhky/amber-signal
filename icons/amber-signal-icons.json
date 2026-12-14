@@ -118,35 +118,17 @@
     "_folder_plain_shut": {
       "iconPath": "./folder-plain-shut.svg"
     },
-    "_folder_D98AA3_open": {
-      "iconPath": "./folder-D98AA3-open.svg"
+    "_folder_35C2C9_open": {
+      "iconPath": "./folder-35C2C9-open.svg"
     },
-    "_folder_D98AA3_shut": {
-      "iconPath": "./folder-D98AA3-shut.svg"
-    },
-    "_folder_8C9BB8_open": {
-      "iconPath": "./folder-8C9BB8-open.svg"
-    },
-    "_folder_8C9BB8_shut": {
-      "iconPath": "./folder-8C9BB8-shut.svg"
-    },
-    "_folder_E9D98B_open": {
-      "iconPath": "./folder-E9D98B-open.svg"
-    },
-    "_folder_E9D98B_shut": {
-      "iconPath": "./folder-E9D98B-shut.svg"
+    "_folder_35C2C9_shut": {
+      "iconPath": "./folder-35C2C9-shut.svg"
     },
     "_folder_4C8DFF_open": {
       "iconPath": "./folder-4C8DFF-open.svg"
     },
     "_folder_4C8DFF_shut": {
       "iconPath": "./folder-4C8DFF-shut.svg"
-    },
-    "_folder_35C2C9_open": {
-      "iconPath": "./folder-35C2C9-open.svg"
-    },
-    "_folder_35C2C9_shut": {
-      "iconPath": "./folder-35C2C9-shut.svg"
     },
     "_folder_5FD38D_open": {
       "iconPath": "./folder-5FD38D-open.svg"
@@ -160,11 +142,29 @@
     "_folder_8BD46E_shut": {
       "iconPath": "./folder-8BD46E-shut.svg"
     },
+    "_folder_8C9BB8_open": {
+      "iconPath": "./folder-8C9BB8-open.svg"
+    },
+    "_folder_8C9BB8_shut": {
+      "iconPath": "./folder-8C9BB8-shut.svg"
+    },
+    "_folder_D98AA3_open": {
+      "iconPath": "./folder-D98AA3-open.svg"
+    },
+    "_folder_D98AA3_shut": {
+      "iconPath": "./folder-D98AA3-shut.svg"
+    },
     "_folder_D9D3C3_open": {
       "iconPath": "./folder-D9D3C3-open.svg"
     },
     "_folder_D9D3C3_shut": {
       "iconPath": "./folder-D9D3C3-shut.svg"
+    },
+    "_folder_E9D98B_open": {
+      "iconPath": "./folder-E9D98B-open.svg"
+    },
+    "_folder_E9D98B_shut": {
+      "iconPath": "./folder-E9D98B-shut.svg"
     },
     "_folder_FF7A33_open": {
       "iconPath": "./folder-FF7A33-open.svg"

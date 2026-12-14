@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# ---------------------------------------------------------------- palette
+# ================================================================ palette
 BLACK = "#000000"
 BAND = "#070B16"       # midnight header bands (tabs strip, section headers, status)
 BAND_HI = "#0E1528"    # hover on bands and lists
@@ -370,7 +370,7 @@ SEMANTIC = {
     "decorator": plain(DECO),
 }
 
-# ---------------------------------------------------------------- icons
+# ================================================================ icons
 # Mnemonic chips: filled block, two-letter code in black.
 CHIP = {
     "py": ("PY", "#4C8DFF"), "nb": ("NB", "#FF7A33"), "md": ("MD", "#D9D3C3"), "tex": ("TX", "#4FCB86"),
@@ -454,7 +454,7 @@ def build_icons(icon_dir):
         defs[f"_{key}"] = {"iconPath": f"./{key}.svg"}
     (icon_dir / "file.svg").write_text(plain_file_svg())
     defs["_file"] = {"iconPath": "./file.svg"}
-    colors = {"plain": FOLDER_PLAIN, **{c.lstrip("#"): c for c in set(FOLDER_KINDS.values())}}
+    colors = {"plain": FOLDER_PLAIN, **{c.lstrip("#"): c for c in sorted(set(FOLDER_KINDS.values()))}}
     for name, color in colors.items():
         for state in ("open", "shut"):
             (icon_dir / f"folder-{name}-{state}.svg").write_text(folder_svg(color, state == "open"))
@@ -478,7 +478,7 @@ def build_icons(icon_dir):
     (icon_dir / "amber-signal-icons.json").write_text(json.dumps(theme, indent=2))
 
 
-# ---------------------------------------------------------------- write
+# ================================================================ write
 def build():
     themes = ROOT / "themes"
     themes.mkdir(exist_ok=True)

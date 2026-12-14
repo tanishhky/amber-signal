@@ -1,0 +1,71 @@
+# Amber Signal
+
+A black theme for VS Code and the editors built on it (Antigravity IDE, Cursor, Windsurf, VSCodium), in the style of a market data terminal. It comes with a matching file icon theme.
+
+![Amber Signal in the editor](images/screenshot.png)
+
+## How it reads
+
+Every color has one job.
+
+- **Amber is focus or a reserved word.** The selected file, the active tab, the indent guide of the folder you are in, the cursor and the current line number are amber. So are `def`, `return`, `if`, `None` and every other reserved word, in bold. Nothing else is amber.
+- **Your own names stay quiet.** Variables are ivory. Parameters are ivory italic. Functions are blue, types are teal, attributes are slate. Only reserved words and the names on `def` and `class` lines are bold.
+- **Strong color means state.** Violet is edited, green is new, gold is a warning, red is an error. You see them in the gutter, the file tree, the tabs and the scrollbar.
+- **File types are two-letter chips.** `PY`, `NB`, `MD`, `TX` and 32 more, each in its own color. Common project folders (`src`, `tests`, `notebooks`, `data`, `docs`, `scripts`, `results`) get their own folder color.
+
+The canvas is pure black. Header bands are deep midnight blue, and every panel and tab has a visible edge.
+
+## Install
+
+1. Install **Amber Signal** from the extensions view.
+2. Run **Preferences: Color Theme** and pick **Amber Signal**.
+3. Run **Preferences: File Icon Theme** and pick **Amber Signal Icons**.
+
+## Recommended settings
+
+```jsonc
+{
+  // lets parameters, types and functions get their own colors
+  "editor.semanticHighlighting.enabled": true,
+  // the amber guide shows which folder holds the selected file
+  "workbench.tree.renderIndentGuides": "always",
+  // shows the folder next to the file name in each tab
+  "workbench.editor.labelFormat": "short",
+  "editor.renderLineHighlight": "all",
+  "editor.minimap.enabled": false
+}
+```
+
+For Python, the variable, parameter and type colors come from semantic tokens, so use a language server that sends them: Pylance in VS Code, or basedpyright in editors that use Open VSX.
+
+The screenshot uses SF Mono, which ships with macOS inside Terminal.app. Any monospace font works.
+
+## File chips
+
+| Chip | Files |
+|---|---|
+| `PY` | Python |
+| `NB` | Jupyter notebooks |
+| `MD` | Markdown |
+| `TX`, `BB` | LaTeX, BibTeX |
+| `PD` | PDF |
+| `CV`, `DT`, `XL` | CSV and TSV; Parquet, Feather, HDF5, pickle, NumPy, SQLite; Excel |
+| `{}` | JSON |
+| `YM`, `TM`, `CF`, `EV` | YAML, TOML, other config files, .env |
+| `SH`, `JS`, `TS`, `HT`, `CS` | Shell, JavaScript, TypeScript, HTML, CSS |
+| `SQ`, `R`, `C`, `C+`, `JV`, `RS`, `GO` | SQL, R, C, C++, Java, Rust, Go |
+| `IM`, `VD`, `DC`, `PP`, `ZP` | Images, video, Word, PowerPoint, archives |
+| `GT`, `LK`, `LG`, `LI`, `DK` | Git files, lock files, logs, licenses, Dockerfile |
+
+## Build from source
+
+Colors live as constants at the top of `scripts/build.py`.
+
+```sh
+python3 scripts/build.py      # rewrites themes/ and icons/
+npx @vscode/vsce package      # builds the .vsix
+```
+
+## License
+
+MIT
