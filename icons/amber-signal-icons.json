@@ -1,0 +1,364 @@
+{
+  "hidesExplorerArrows": false,
+  "iconDefinitions": {
+    "_py": {
+      "iconPath": "./py.svg"
+    },
+    "_nb": {
+      "iconPath": "./nb.svg"
+    },
+    "_md": {
+      "iconPath": "./md.svg"
+    },
+    "_tex": {
+      "iconPath": "./tex.svg"
+    },
+    "_bib": {
+      "iconPath": "./bib.svg"
+    },
+    "_pdf": {
+      "iconPath": "./pdf.svg"
+    },
+    "_data": {
+      "iconPath": "./data.svg"
+    },
+    "_csv": {
+      "iconPath": "./csv.svg"
+    },
+    "_xls": {
+      "iconPath": "./xls.svg"
+    },
+    "_json": {
+      "iconPath": "./json.svg"
+    },
+    "_cfg": {
+      "iconPath": "./cfg.svg"
+    },
+    "_yml": {
+      "iconPath": "./yml.svg"
+    },
+    "_toml": {
+      "iconPath": "./toml.svg"
+    },
+    "_env": {
+      "iconPath": "./env.svg"
+    },
+    "_html": {
+      "iconPath": "./html.svg"
+    },
+    "_css": {
+      "iconPath": "./css.svg"
+    },
+    "_js": {
+      "iconPath": "./js.svg"
+    },
+    "_ts": {
+      "iconPath": "./ts.svg"
+    },
+    "_sh": {
+      "iconPath": "./sh.svg"
+    },
+    "_img": {
+      "iconPath": "./img.svg"
+    },
+    "_doc": {
+      "iconPath": "./doc.svg"
+    },
+    "_ppt": {
+      "iconPath": "./ppt.svg"
+    },
+    "_r": {
+      "iconPath": "./r.svg"
+    },
+    "_sql": {
+      "iconPath": "./sql.svg"
+    },
+    "_git": {
+      "iconPath": "./git.svg"
+    },
+    "_lock": {
+      "iconPath": "./lock.svg"
+    },
+    "_log": {
+      "iconPath": "./log.svg"
+    },
+    "_lic": {
+      "iconPath": "./lic.svg"
+    },
+    "_docker": {
+      "iconPath": "./docker.svg"
+    },
+    "_c": {
+      "iconPath": "./c.svg"
+    },
+    "_cpp": {
+      "iconPath": "./cpp.svg"
+    },
+    "_java": {
+      "iconPath": "./java.svg"
+    },
+    "_rs": {
+      "iconPath": "./rs.svg"
+    },
+    "_go": {
+      "iconPath": "./go.svg"
+    },
+    "_zip": {
+      "iconPath": "./zip.svg"
+    },
+    "_vid": {
+      "iconPath": "./vid.svg"
+    },
+    "_file": {
+      "iconPath": "./file.svg"
+    },
+    "_folder_plain_open": {
+      "iconPath": "./folder-plain-open.svg"
+    },
+    "_folder_plain_shut": {
+      "iconPath": "./folder-plain-shut.svg"
+    },
+    "_folder_D98AA3_open": {
+      "iconPath": "./folder-D98AA3-open.svg"
+    },
+    "_folder_D98AA3_shut": {
+      "iconPath": "./folder-D98AA3-shut.svg"
+    },
+    "_folder_8C9BB8_open": {
+      "iconPath": "./folder-8C9BB8-open.svg"
+    },
+    "_folder_8C9BB8_shut": {
+      "iconPath": "./folder-8C9BB8-shut.svg"
+    },
+    "_folder_E9D98B_open": {
+      "iconPath": "./folder-E9D98B-open.svg"
+    },
+    "_folder_E9D98B_shut": {
+      "iconPath": "./folder-E9D98B-shut.svg"
+    },
+    "_folder_4C8DFF_open": {
+      "iconPath": "./folder-4C8DFF-open.svg"
+    },
+    "_folder_4C8DFF_shut": {
+      "iconPath": "./folder-4C8DFF-shut.svg"
+    },
+    "_folder_35C2C9_open": {
+      "iconPath": "./folder-35C2C9-open.svg"
+    },
+    "_folder_35C2C9_shut": {
+      "iconPath": "./folder-35C2C9-shut.svg"
+    },
+    "_folder_5FD38D_open": {
+      "iconPath": "./folder-5FD38D-open.svg"
+    },
+    "_folder_5FD38D_shut": {
+      "iconPath": "./folder-5FD38D-shut.svg"
+    },
+    "_folder_8BD46E_open": {
+      "iconPath": "./folder-8BD46E-open.svg"
+    },
+    "_folder_8BD46E_shut": {
+      "iconPath": "./folder-8BD46E-shut.svg"
+    },
+    "_folder_D9D3C3_open": {
+      "iconPath": "./folder-D9D3C3-open.svg"
+    },
+    "_folder_D9D3C3_shut": {
+      "iconPath": "./folder-D9D3C3-shut.svg"
+    },
+    "_folder_FF7A33_open": {
+      "iconPath": "./folder-FF7A33-open.svg"
+    },
+    "_folder_FF7A33_shut": {
+      "iconPath": "./folder-FF7A33-shut.svg"
+    }
+  },
+  "file": "_file",
+  "folder": "_folder_plain_shut",
+  "folderExpanded": "_folder_plain_open",
+  "rootFolder": "_folder_plain_shut",
+  "rootFolderExpanded": "_folder_plain_open",
+  "fileExtensions": {
+    "py": "_py",
+    "pyi": "_py",
+    "pyx": "_py",
+    "ipynb": "_nb",
+    "md": "_md",
+    "markdown": "_md",
+    "mdx": "_md",
+    "tex": "_tex",
+    "sty": "_tex",
+    "cls": "_tex",
+    "bib": "_bib",
+    "pdf": "_pdf",
+    "csv": "_csv",
+    "tsv": "_csv",
+    "parquet": "_data",
+    "feather": "_data",
+    "h5": "_data",
+    "hdf5": "_data",
+    "pkl": "_data",
+    "pickle": "_data",
+    "npy": "_data",
+    "npz": "_data",
+    "db": "_data",
+    "sqlite": "_data",
+    "arrow": "_data",
+    "xlsx": "_xls",
+    "xls": "_xls",
+    "xlsm": "_xls",
+    "json": "_json",
+    "jsonl": "_json",
+    "geojson": "_json",
+    "yaml": "_yml",
+    "yml": "_yml",
+    "toml": "_toml",
+    "ini": "_cfg",
+    "cfg": "_cfg",
+    "conf": "_cfg",
+    "plist": "_cfg",
+    "env": "_env",
+    "html": "_html",
+    "htm": "_html",
+    "css": "_css",
+    "scss": "_css",
+    "js": "_js",
+    "mjs": "_js",
+    "cjs": "_js",
+    "jsx": "_js",
+    "ts": "_ts",
+    "tsx": "_ts",
+    "sh": "_sh",
+    "zsh": "_sh",
+    "bash": "_sh",
+    "fish": "_sh",
+    "png": "_img",
+    "jpg": "_img",
+    "jpeg": "_img",
+    "gif": "_img",
+    "svg": "_img",
+    "webp": "_img",
+    "heic": "_img",
+    "ico": "_img",
+    "docx": "_doc",
+    "doc": "_doc",
+    "pptx": "_ppt",
+    "r": "_r",
+    "rmd": "_r",
+    "sql": "_sql",
+    "lock": "_lock",
+    "log": "_log",
+    "c": "_c",
+    "h": "_c",
+    "cpp": "_cpp",
+    "hpp": "_cpp",
+    "cc": "_cpp",
+    "java": "_java",
+    "rs": "_rs",
+    "go": "_go",
+    "zip": "_zip",
+    "gz": "_zip",
+    "tar": "_zip",
+    "mp4": "_vid",
+    "mov": "_vid"
+  },
+  "fileNames": {
+    "pyproject.toml": "_cfg",
+    "requirements.txt": "_cfg",
+    "setup.cfg": "_cfg",
+    "setup.py": "_py",
+    "makefile": "_sh",
+    ".gitignore": "_git",
+    ".gitattributes": "_git",
+    ".gitmodules": "_git",
+    "license": "_lic",
+    "license.md": "_lic",
+    "dockerfile": "_docker",
+    ".env": "_env",
+    ".env.local": "_env",
+    "package.json": "_json",
+    "uv.lock": "_lock",
+    "poetry.lock": "_lock",
+    "package-lock.json": "_lock",
+    ".ds_store": "_git"
+  },
+  "folderNames": {
+    "src": "_folder_4C8DFF_shut",
+    "lib": "_folder_4C8DFF_shut",
+    "app": "_folder_4C8DFF_shut",
+    "tests": "_folder_5FD38D_shut",
+    "test": "_folder_5FD38D_shut",
+    "notebooks": "_folder_FF7A33_shut",
+    "notebook": "_folder_FF7A33_shut",
+    "data": "_folder_35C2C9_shut",
+    "datasets": "_folder_35C2C9_shut",
+    "raw": "_folder_35C2C9_shut",
+    "processed": "_folder_35C2C9_shut",
+    "docs": "_folder_D9D3C3_shut",
+    "doc": "_folder_D9D3C3_shut",
+    "paper": "_folder_D9D3C3_shut",
+    "papers": "_folder_D9D3C3_shut",
+    "report": "_folder_D9D3C3_shut",
+    "scripts": "_folder_8BD46E_shut",
+    "bin": "_folder_8BD46E_shut",
+    "config": "_folder_8C9BB8_shut",
+    "configs": "_folder_8C9BB8_shut",
+    ".github": "_folder_8C9BB8_shut",
+    ".vscode": "_folder_8C9BB8_shut",
+    "figures": "_folder_D98AA3_shut",
+    "plots": "_folder_D98AA3_shut",
+    "assets": "_folder_D98AA3_shut",
+    "images": "_folder_D98AA3_shut",
+    "results": "_folder_E9D98B_shut",
+    "output": "_folder_E9D98B_shut",
+    "outputs": "_folder_E9D98B_shut"
+  },
+  "folderNamesExpanded": {
+    "src": "_folder_4C8DFF_open",
+    "lib": "_folder_4C8DFF_open",
+    "app": "_folder_4C8DFF_open",
+    "tests": "_folder_5FD38D_open",
+    "test": "_folder_5FD38D_open",
+    "notebooks": "_folder_FF7A33_open",
+    "notebook": "_folder_FF7A33_open",
+    "data": "_folder_35C2C9_open",
+    "datasets": "_folder_35C2C9_open",
+    "raw": "_folder_35C2C9_open",
+    "processed": "_folder_35C2C9_open",
+    "docs": "_folder_D9D3C3_open",
+    "doc": "_folder_D9D3C3_open",
+    "paper": "_folder_D9D3C3_open",
+    "papers": "_folder_D9D3C3_open",
+    "report": "_folder_D9D3C3_open",
+    "scripts": "_folder_8BD46E_open",
+    "bin": "_folder_8BD46E_open",
+    "config": "_folder_8C9BB8_open",
+    "configs": "_folder_8C9BB8_open",
+    ".github": "_folder_8C9BB8_open",
+    ".vscode": "_folder_8C9BB8_open",
+    "figures": "_folder_D98AA3_open",
+    "plots": "_folder_D98AA3_open",
+    "assets": "_folder_D98AA3_open",
+    "images": "_folder_D98AA3_open",
+    "results": "_folder_E9D98B_open",
+    "output": "_folder_E9D98B_open",
+    "outputs": "_folder_E9D98B_open"
+  },
+  "languageIds": {
+    "python": "_py",
+    "jupyter": "_nb",
+    "markdown": "_md",
+    "latex": "_tex",
+    "json": "_json",
+    "jsonc": "_json",
+    "yaml": "_yml",
+    "toml": "_toml",
+    "shellscript": "_sh",
+    "html": "_html",
+    "css": "_css",
+    "javascript": "_js",
+    "typescript": "_ts",
+    "sql": "_sql",
+    "bibtex": "_bib"
+  }
+}

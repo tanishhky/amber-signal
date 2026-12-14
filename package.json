@@ -1,0 +1,55 @@
+{
+  "name": "amber-signal",
+  "displayName": "Amber Signal",
+  "description": "Black terminal-style theme: amber marks focus and reserved words, color marks state, two-letter chips mark file types.",
+  "version": "0.2.0",
+  "publisher": "tanishhky",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanishhky/amber-signal"
+  },
+  "bugs": {
+    "url": "https://github.com/tanishhky/amber-signal/issues"
+  },
+  "homepage": "https://github.com/tanishhky/amber-signal#readme",
+  "keywords": [
+    "theme",
+    "dark theme",
+    "black",
+    "amber",
+    "terminal",
+    "finance",
+    "file icons",
+    "icon theme",
+    "oled",
+    "python"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Amber Signal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/amber-signal-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "amber-signal-icons",
+        "label": "Amber Signal Icons",
+        "path": "./icons/amber-signal-icons.json"
+      }
+    ]
+  }
+}
