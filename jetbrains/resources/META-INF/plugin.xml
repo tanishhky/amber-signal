@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>com.github.tanishhky.ambersignal</id>
+  <name>Amber Signal</name>
+  <version>0.2.0</version>
+  <vendor url="https://github.com/tanishhky/amber-signal">Tanishk Yadav</vendor>
+  <description><![CDATA[<p>A black theme in the style of a market data terminal.</p><ul><li>Amber marks focus and reserved words, in bold. Nothing else is amber.</li><li>Your own names stay quiet: ivory variables, italic parameters, blue functions, teal types.</li><li>Strong color means state: violet edited, green new, gold warning, red error.</li></ul><p>The same palette as the Amber Signal theme for VS Code and Zed.</p>]]></description>
+  <change-notes><![CDATA[<p>0.2.0: first release.</p>]]></change-notes>
+  <idea-version since-build="233"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="amber-signal" path="/themes/amber-signal.theme.json"/>
+  </extensions>
+</idea-plugin>

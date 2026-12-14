@@ -1,0 +1,7 @@
+id = "amber-signal-theme"
+name = "Amber Signal"
+version = "0.2.0"
+schema_version = 1
+authors = ["Tanishk Yadav"]
+description = "Black terminal-style theme: amber marks focus and reserved words, color marks state."
+repository = "https://github.com/tanishhky/amber-signal"

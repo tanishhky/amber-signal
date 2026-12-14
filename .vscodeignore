@@ -4,3 +4,7 @@ scripts/**
 node_modules/**
 *.vsix
 .DS_Store
+zed/**
+jetbrains/**
+terminal/**
+dist/**

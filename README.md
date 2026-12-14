@@ -57,12 +57,25 @@ The screenshot uses SF Mono, which ships with macOS inside Terminal.app. Any mon
 | `IM`, `VD`, `DC`, `PP`, `ZP` | Images, video, Word, PowerPoint, archives |
 | `GT`, `LK`, `LG`, `LI`, `DK` | Git files, lock files, logs, licenses, Dockerfile |
 
+## Other editors and terminals
+
+The same palette and rules, without the file chips, which only VS Code-family editors can show.
+
+| Where | Files | Install |
+|---|---|---|
+| Zed | [`zed/`](zed) | Clone this repo, run **zed: install dev extension** and pick the `zed` folder, then choose **Amber Signal** in the theme selector. |
+| JetBrains IDEs (PyCharm, IntelliJ IDEA and others, 2023.3 or later) | [`jetbrains/`](jetbrains) | Download `amber-signal-jetbrains-<version>.jar` from [Releases](https://github.com/tanishhky/amber-signal/releases), then **Settings > Plugins >** gear icon **> Install Plugin from Disk**. |
+| iTerm2 | [`terminal/Amber Signal.itermcolors`](terminal) | **Settings > Profiles > Colors > Color Presets > Import**, then pick it from the same menu. |
+| Terminal.app | [`terminal/Amber Signal.terminal`](terminal) | Open the file, then set **Amber Signal** as the default in **Settings > Profiles**. |
+| Warp | [`terminal/amber_signal.yaml`](terminal) | Copy it to `~/.warp/themes/`, then pick it in **Settings > Appearance > Themes**. |
+
 ## Build from source
 
-Colors live as constants at the top of `scripts/build.py`.
+Colors live as constants at the top of `scripts/build.py`. The ports read them from there.
 
 ```sh
 python3 scripts/build.py      # rewrites themes/ and icons/
+python3 scripts/ports.py      # rewrites zed/, jetbrains/, terminal/ and dist/*.jar
 npx @vscode/vsce package      # builds the .vsix
 ```
 

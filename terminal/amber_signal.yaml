@@ -1,0 +1,25 @@
+name: Amber Signal
+accent: '#FB8B1E'
+cursor: '#FB8B1E'
+background: '#000000'
+foreground: '#ECE8DF'
+details: darker
+terminal_colors:
+  normal:
+    black: '#000000'
+    red: '#FF4D5E'
+    green: '#5FD38D'
+    yellow: '#FB8B1E'
+    blue: '#6E9BFF'
+    magenta: '#A08CFF'
+    cyan: '#7CC4CF'
+    white: '#C9CCD6'
+  bright:
+    black: '#4A5168'
+    red: '#FF7A86'
+    green: '#8BE6AE'
+    yellow: '#FFB65C'
+    blue: '#9DBBFF'
+    magenta: '#C2B5FF'
+    cyan: '#A6E3EA'
+    white: '#FFFFFF'
