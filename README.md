@@ -1,5 +1,7 @@
 # Amber Signal
 
+[![Downloads across Open VSX, the VS Code Marketplace, JetBrains Marketplace and GitHub](https://img.shields.io/endpoint?url=https%3A%2F%2Fwww.tanishkyadav.me%2Fapi%2Fdownloads%3Fp%3Damber-signal)](#install)
+
 A black theme for VS Code and the editors built on it (Antigravity IDE, Cursor, Windsurf, VSCodium), in the style of a market data terminal. It comes with a matching file icon theme, and the same palette is ported to JetBrains IDEs, Zed and three terminals.
 
 ![Amber Signal in VS Code](images/screenshot.png)
