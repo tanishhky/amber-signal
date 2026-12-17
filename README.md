@@ -1,8 +1,8 @@
 # Amber Signal
 
-A black theme for VS Code and the editors built on it (Antigravity IDE, Cursor, Windsurf, VSCodium), in the style of a market data terminal. It comes with a matching file icon theme.
+A black theme for VS Code and the editors built on it (Antigravity IDE, Cursor, Windsurf, VSCodium), in the style of a market data terminal. It comes with a matching file icon theme, and the same palette is ported to JetBrains IDEs, Zed and three terminals.
 
-![Amber Signal in the editor](images/screenshot.png)
+![Amber Signal in VS Code](images/screenshot.png)
 
 ## How it reads
 
@@ -68,6 +68,16 @@ The same palette and rules, without the file chips, which only VS Code-family ed
 | iTerm2 | [`terminal/Amber Signal.itermcolors`](terminal) | **Settings > Profiles > Colors > Color Presets > Import**, then pick it from the same menu. |
 | Terminal.app | [`terminal/Amber Signal.terminal`](terminal) | Open the file, then set **Amber Signal** as the default in **Settings > Profiles**. |
 | Warp | [`terminal/amber_signal.yaml`](terminal) | Copy it to `~/.warp/themes/`, then pick it in **Settings > Appearance > Themes**. |
+
+### In a JetBrains IDE
+
+PyCharm with the editor scheme and the UI theme. Amber marks the open file and every reserved word; the gutter shows edited lines in violet and new lines in green.
+
+![Amber Signal in PyCharm: project tree and editor](images/jetbrains-editor.png)
+
+| Changes waiting to commit | An error and a warning |
+|---|---|
+| ![Commit panel: modified files in violet, the new file in green](images/jetbrains-changes.png) | ![Problems panel: an unresolved name in red, a type mismatch in gold](images/jetbrains-problems.png) |
 
 ## Build from source
 
